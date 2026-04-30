@@ -1,0 +1,1 @@
+python3 -m pytest/Users/yarro/Documents/Python/DZ_12.py
